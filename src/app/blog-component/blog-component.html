@@ -1,0 +1,27 @@
+
+<div>
+    <h1>BLOG </h1>
+    @for (post of posts; track $index) {
+    <div [id]=post.id class="post">
+        <h3 class ="titulo">{{post.titulo}}</h3>
+        <span class="data">{{post.dataPublicacao}}</span>
+        <p class="conteudo">{{post.conteudo}}</p>
+        <div class="likeBox">
+            <span class="numLike">{{post.numCurtidas}} curtidas</span>
+            <button class="btnLike" (click)="curtir(post.id)">Curtir</button>
+        </div>
+        <div class="comentBox">
+            <div class="headerComent">
+                <h4 class="titleComent">Comentários</h4>
+                <p class="numComent">{{post.listaComentarios.length}}</p>
+            </div>
+            @for (comentario of post.listaComentarios; track $index) {
+            <p class="coment">{{comentario}}</p>
+            }
+            <input type="text" [(ngModel)]="comentTexto">
+            <button class="btnComent"(click)="comentar(post.id)">Enviar</button>
+        
+        </div>
+    </div>
+}
+</div>

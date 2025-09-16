@@ -1,0 +1,35 @@
+.post{
+    border: 1px solid black;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.likeBox{
+    display: flex;
+    align-items: center;
+}
+
+.headerComent{
+    display: flex;
+    align-items: center;
+    height: min-content;
+    margin-top: 30px;
+}
+
+
+.numComent{
+    margin-left: 20px;
+}
+
+.btnLike{
+    margin-left: 10px;
+}
+
+.data{
+    color: rgb(111, 111, 111);
+}
+
+.titulo{
+    margin-bottom: 2px !important;
+}
